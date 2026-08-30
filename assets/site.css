@@ -531,6 +531,40 @@ h2 {
   outline: none;
 }
 
+.vowel-focus-toggle {
+  appearance: none;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  color: var(--ink-soft);
+  cursor: pointer;
+  padding: 0;
+  width: 2.7rem;
+  height: 2.3rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1;
+  -webkit-tap-highlight-color: transparent;
+  transition: color 160ms ease, opacity 180ms ease;
+}
+
+.vowel-focus-toggle span span {
+  color: currentColor;
+  opacity: 0.35;
+}
+
+.vowel-focus-toggle:hover,
+.vowel-focus-toggle:focus-visible,
+.vowel-focus-toggle[aria-pressed="true"] {
+  color: var(--accent);
+  outline: none;
+}
+
 .text-size-panel {
   position: absolute;
   top: 100%;
@@ -640,6 +674,7 @@ body.teleprompter-active .song-titlebar h1,
 body.teleprompter-active .lead,
 body.teleprompter-active .song-controls .chord-toggle,
 body.teleprompter-active .song-controls .text-size-toggle,
+body.teleprompter-active .song-controls .vowel-focus-toggle,
 body.teleprompter-active .song-controls .text-size-panel {
   opacity: 0;
   visibility: hidden;
@@ -671,7 +706,8 @@ body.teleprompter-active .song-controls .teleprompter-toggle {
 
 .chord-toggle.is-pulsing,
 .teleprompter-toggle.is-pulsing,
-.text-size-toggle.is-pulsing {
+.text-size-toggle.is-pulsing,
+.vowel-focus-toggle.is-pulsing {
   animation: toggle-pulse 340ms cubic-bezier(0.22, 0.84, 0.31, 1.12);
 }
 
@@ -743,6 +779,7 @@ body.teleprompter-active.teleprompter-manual-scroll
 .lead,
 .song-controls .chord-toggle,
 .song-controls .text-size-toggle,
+.song-controls .vowel-focus-toggle,
 .song-controls .text-size-panel {
   transition:
     opacity 180ms ease,
