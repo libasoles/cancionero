@@ -140,7 +140,7 @@
     "  font-weight: 700;",
     "}",
     ":host([data-vowel-focus]) .letra .vowel-focus__consonant {",
-    "  opacity: 0.28;",
+    "  color: transparent;",
     "}",
     "",
     "/* ----- Impresión ----- */",

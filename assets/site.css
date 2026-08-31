@@ -533,7 +533,7 @@ h2 {
 
 .vowel-focus-toggle {
   appearance: none;
-  background: transparent;
+  background-color: transparent;
   border: none;
   box-shadow: none;
   color: var(--ink-soft);
@@ -546,7 +546,7 @@ h2 {
   justify-content: center;
   border-radius: 999px;
   font-family: var(--serif);
-  font-size: 1.15rem;
+  font-size: 1.45rem;
   font-weight: 700;
   line-height: 1;
   -webkit-tap-highlight-color: transparent;
